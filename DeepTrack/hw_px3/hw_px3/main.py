@@ -5,9 +5,8 @@ import time
 import numpy as np
 import rclpy
 import serial
-from rclpy.node import Node
-
 from custom_msgs.msg import AbsResult
+from rclpy.node import Node
 
 
 def theta(x, z, max_x):

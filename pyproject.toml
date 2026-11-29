@@ -4,7 +4,7 @@
 # uv run ruff format --check .
 # uv run ruff format [file]
 [project]
-name = "your-project"
+name = "px-v4-0-deeptrack"
 version = "0.1.0"
 description = ""
 readme = "README.md"
@@ -19,10 +19,11 @@ dev = [
 [tool.ruff]
 line-length = 88
 target-version = "py312"
+extend-exclude = ["prototype/yolov7s"]  # kept as it was (YOLOv7 helper)
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
-ignore = []
+ignore = ["E501"]  # archived code: long lines are left as they were
 
 [tool.ruff.format]
 quote-style = "double"
